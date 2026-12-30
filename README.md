@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained. `Shuttle.Uris` will receive no further updates; the last version is `21.0.1`. Use `HttpUtility.ParseQueryString` to parse a query string. Issues and pull requests are no longer accepted.
+
 # Shuttle.Uris
 
 ```bash
